@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ammar Ibnu Shamim's academic portfolio, achievements, research interests and technology projects.">
+  <title>Ammar Ibnu Shamim | Academic Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #17243b;
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      background: white;
+      border-bottom: 1px solid #e7ebf1;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      color: #14294b;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #42516a;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 520px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 90px 10%;
+      background: linear-gradient(120deg, #10213e, #203d68);
+      color: white;
+    }
+
+    .eyebrow {
+      color: #9fc5ff;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.15;
+      margin: 22px 0;
+    }
+
+    .hero h2 {
+      color: #b6d2ff;
+      font-size: clamp(20px, 3vw, 30px);
+      font-weight: 500;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin-top: 20px;
+      color: #dce6f5;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 24px;
+      background: #ffffff;
+      color: #14294b;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      width: fit-content;
+    }
+
+    section {
+      padding: 75px 10%;
+    }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 12px;
+      color: #14294b;
+    }
+
+    .subtitle {
+      color: #65738a;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border: 1px solid #e5eaf1;
+      border-radius: 10px;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #19365e;
+      margin-bottom: 12px;
+    }
+
+    .about {
+      background: #edf2f8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #10213e;
+      color: #dce6f5;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: #b6d2ff;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    @media(max-width: 650px) {
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a { margin: 0 7px; }
+      .hero { padding: 75px 7%; }
+      section { padding: 55px 7%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">AMMAR.</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <span class="eyebrow">ACADEMIC PORTFOLIO</span>
+
+    <h1>Ammar Ibnu Shamim</h1>
+
+    <h2>Exploring Science, Technology & Innovation.</h2>
+
+    <p>
+      An aspiring researcher with interests in mathematics,
+      physics, computer science, and artificial intelligence.
+    </p>
+
+    <a class="button" href="#about">Explore My Portfolio →</a>
+  </header>
+
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      Welcome to my academic portfolio. This website documents
+      my academic journey, intellectual interests, achievements,
+      research activities, and technology projects.
+    </p>
+    <p>
+      More information about my academic background and
+      experiences will be added soon.
+    </p>
+  </section>
+
+  <section id="interests">
+    <h2 class="section-title">Areas of Interest</h2>
+    <p class="subtitle">
+      Exploring ideas across science and technology.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Mathematics</h3>
+        <p>Problem solving, mathematical reasoning and exploration.</p>
+      </div>
+
+      <div class="card">
+        <h3>Physics</h3>
+        <p>Understanding the fundamental principles of nature.</p>
+      </div>
+
+      <div class="card">
+        <h3>Computer Science</h3>
+        <p>Programming, algorithms and computational thinking.</p>
+      </div>
+
+      <div class="card">
+        <h3>Artificial Intelligence</h3>
+        <p>Machine learning and emerging intelligent technologies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" class="about">
+    <h2 class="section-title">Achievements & Activities</h2>
+    <p>
+      A dedicated section for academic competitions,
+      Olympiads, awards and certificates.
+    </p>
+    <p>Detailed records will be published here.</p>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Connect With Me</h2>
+    <p class="subtitle">
+      Find my academic and technical profiles.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>LinkedIn</h3>
+        <p>Professional academic profile.</p>
+      </div>
+      <div class="card">
+        <h3>GitHub</h3>
+        <p>Projects and programming work.</p>
+      </div>
+      <div class="card">
+        <h3>Google Scholar</h3>
+        <p>Research and academic publications.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Ammar Ibnu Shamim. All rights reserved.</p>
+    <p>Academic Portfolio | Bangladesh</p>
+  </footer>
+
+</body>
+</html>
