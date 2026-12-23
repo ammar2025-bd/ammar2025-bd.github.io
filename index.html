@@ -20,7 +20,6 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: linear-gradient(115deg, #102a43, #173d5c);
 }
 
 .hero-visual {
@@ -30,13 +29,15 @@
   height: 100%;
   z-index: 0;
   pointer-events: none;
-  overflow: hidden;
 }
 
 .hero-grid {
   position: relative;
   z-index: 2;
 }
+
+
+
 
 /* Earth */
 .earth-body {
@@ -644,6 +645,21 @@
         padding: 25px 20px;
       }
     }
+    
+  @media (max-width: 650px) {
+    .hero-visual {
+      opacity: .55;
+    }
+  
+    .satellite-orbit {
+      animation-duration: 30s;
+    }
+  
+    .hero {
+      overflow: hidden;
+    }
+  } 
+  
   </style>
 </head>
 
