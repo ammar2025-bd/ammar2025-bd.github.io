@@ -658,7 +658,249 @@
     .hero {
       overflow: hidden;
     }
-  } 
+  }
+    
+/* =========================================
+   AMMAR PORTFOLIO — NAVY & GREEN THEME
+   Design update: Version 2.0
+========================================= */
+
+:root {
+  --navy: #071426;
+  --blue: #62a9ff;
+  --teal: #65d6a0;
+  --mint: #65d6a0;
+
+  --background: #071426;
+  --white: #10243b;
+  --text: #edf4ff;
+  --muted: #a3b3c9;
+  --border: rgba(174, 202, 235, .13);
+}
+
+/* Typography */
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+h1, h2, h3, .logo {
+  font-family: "Manrope", sans-serif;
+}
+
+/* Navigation */
+header {
+  background: rgba(7, 20, 38, .88);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(18px);
+}
+
+.logo {
+  color: #edf4ff;
+  letter-spacing: -.5px;
+}
+
+.logo span {
+  color: var(--green, #65d6a0);
+}
+
+.nav-links a {
+  color: #a3b3c9;
+}
+
+.nav-links a:hover {
+  color: #65d6a0;
+}
+
+.menu-toggle {
+  color: #edf4ff;
+}
+
+/* Hero */
+.hero {
+  background:
+    radial-gradient(ellipse at 75% 48%, rgba(26,93,139,.20), transparent 42%),
+    linear-gradient(130deg, #071426, #0b1d33 70%, #0b2538);
+  color: #edf4ff;
+}
+
+.hero h1 {
+  color: #edf4ff;
+  font-weight: 800;
+}
+
+.hero h2 {
+  color: #b9d8f8;
+}
+
+.hero-description {
+  color: #a3b3c9;
+}
+
+.eyebrow {
+  color: #65d6a0;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #65d6a0;
+  color: #071426;
+}
+
+.btn-primary:hover {
+  background: #edf4ff;
+  color: #071426;
+}
+
+.btn-outline {
+  border-color: rgba(174,202,235,.35);
+  color: #edf4ff;
+}
+
+.btn-outline:hover {
+  background: rgba(98,169,255,.12);
+  border-color: #62a9ff;
+}
+
+/* Portrait */
+.portrait-frame {
+  border-color: rgba(101,214,160,.55);
+  background: rgba(255,255,255,.035);
+}
+
+.portrait-label {
+  background: #65d6a0;
+  color: #071426;
+}
+
+/* All sections */
+section {
+  background-color: #071426;
+}
+
+.about,
+.achievements,
+.contact {
+  background: #0b1d33;
+}
+
+/* Section headings */
+.section-heading h2 {
+  color: #edf4ff;
+}
+
+.section-heading p {
+  color: #a3b3c9;
+}
+
+.section-heading .eyebrow {
+  color: #65d6a0;
+}
+
+/* About */
+.about-content p {
+  color: #b6c6d9;
+}
+
+/* Cards */
+.interest-card,
+.content-card {
+  background: #10243b;
+  border: 1px solid rgba(174,202,235,.13);
+  box-shadow: none;
+}
+
+.interest-card:hover,
+.content-card:hover {
+  border-color: rgba(101,214,160,.5);
+  box-shadow: 0 12px 30px rgba(0,0,0,.18);
+}
+
+.interest-icon {
+  background: #183a4c;
+  color: #65d6a0;
+}
+
+.interest-card h3,
+.content-card h3 {
+  color: #edf4ff;
+}
+
+.interest-card p,
+.content-card p {
+  color: #a3b3c9;
+}
+
+.content-card {
+  border-top: 3px solid #65d6a0;
+}
+
+.card-tag {
+  background: rgba(101,214,160,.12);
+  color: #65d6a0;
+}
+
+.text-link {
+  color: #62a9ff;
+}
+
+/* Learning journey */
+.journey-box {
+  background: linear-gradient(120deg, #10243b, #173b54);
+  border: 1px solid rgba(101,214,160,.18);
+}
+
+.journey-box h3 {
+  color: #edf4ff;
+}
+
+.journey-box p {
+  color: #b6c6d9;
+}
+
+/* Contact */
+.contact-link {
+  background: #10243b;
+  border-color: rgba(174,202,235,.15);
+  color: #edf4ff;
+}
+
+.contact-link:hover {
+  background: #65d6a0;
+  color: #071426;
+  border-color: #65d6a0;
+}
+
+/* Footer */
+footer {
+  background: #050f1d;
+  color: #a3b3c9;
+}
+
+footer span {
+  color: #65d6a0;
+}
+
+/* Mobile navigation */
+@media (max-width: 650px) {
+  .nav-links {
+    background: #0b1d33;
+    border-bottom: 1px solid rgba(174,202,235,.13);
+  }
+
+  .nav-links a {
+    color: #edf4ff;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
   
   </style>
 </head>
