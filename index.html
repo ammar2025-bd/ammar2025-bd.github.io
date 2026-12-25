@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,145 +5,70 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Ammar Ibnu Shamim | Academic Portfolio</title>
-  <meta name="description" content="Academic portfolio of Ammar Ibnu Shamim, with interests in mathematics, physics, computer science and artificial intelligence.">
+  <meta name="description" content="Academic portfolio of Ammar Ibnu Shamim, student at Notre Dame College, Bangladesh, with interests in mathematics, physics, computer science, and artificial intelligence.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ammar2025-bd.github.io/">
 
+  <!-- Open Graph & Twitter Metadata for Link Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ammar2025-bd.github.io/">
+  <meta property="og:title" content="Ammar Ibnu Shamim | Academic Portfolio">
+  <meta property="og:description" content="Aspiring researcher exploring mathematics, physics, computer science, and artificial intelligence. SSC '26 Dhaka Board 2nd, Marks Active School Genius National Champion, International Coding Olympiad Bronze Medalist.">
+  <meta property="og:image" content="https://ammar2025-bd.github.io/ammar-portrait.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ammar Ibnu Shamim | Academic Portfolio">
+  <meta name="twitter:description" content="Academic portfolio of Ammar Ibnu Shamim — Mathematics, Physics, Computer Science & AI.">
+  <meta name="twitter:image" content="https://ammar2025-bd.github.io/ammar-portrait.jpg">
+
+  <!-- Structured Data (Person Schema for Search Engines) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ammar Ibnu Shamim",
+      "url": "https://ammar2025-bd.github.io/",
+      "image": "https://ammar2025-bd.github.io/ammar-portrait.jpg",
+      "description": "Aspiring researcher and Grade 11 student at Notre Dame College, Bangladesh, focusing on mathematics, physics, computer science, and artificial intelligence.",
+      "nationality": {
+        "@type": "Country",
+        "name": "Bangladesh"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Notre Dame College, Bangladesh"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "University Laboratory School & College"
+      },
+      "sameAs": [
+        "https://github.com/ammar2025-bd",
+        "https://www.linkedin.com/in/ammar-ibnu-shamim/",
+        "https://www.kaggle.com/ammarshamim",
+        "https://independent.academia.edu/AMMARSHAMIM2"
+      ]
+    }
+  </script>
+
+  <!-- Updated Fonts: Space Grotesk & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
   <style>
-    
-/* ===== FUTURISTIC HERO BACKGROUND ===== */
-
-.hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-}
-
-.hero-visual {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 0;
-  pointer-events: none;
-}
-
-.hero-grid {
-  position: relative;
-  z-index: 2;
-}
-
-
-
-
-/* Earth */
-.earth-body {
-  fill: url(#earthGradient);
-  stroke: #9bc9df;
-  stroke-width: 1.5;
-}
-
-.earth-land {
-  fill: #547b91;
-  opacity: .75;
-}
-
-.earth-atmosphere {
-  fill: none;
-  stroke: #b9e8ff;
-  stroke-width: 2;
-  opacity: .45;
-}
-
-/* Satellite */
-.satellite-orbit {
-  transform-box: view-box;
-  transform-origin: 930px 270px;
-  animation: satelliteOrbit 22s linear infinite;
-  filter: drop-shadow(0 3px 7px rgba(0,0,0,.45));
-}
-
-@keyframes satelliteOrbit {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-/* Sun */
-.sun-glow {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: sunPulse 5s ease-in-out infinite;
-}
-
-@keyframes sunPulse {
-  0%, 100% {
-    opacity: .65;
-    transform: scale(.94);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1.08);
-  }
-}
-
-/* Motherboard circuit traces */
-.circuit-trace {
-  fill: none;
-  stroke: #7eafc5;
-  stroke-width: 1.15;
-  stroke-opacity: .48;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.circuit-trace-bright {
-  fill: none;
-  stroke: #bceaff;
-  stroke-width: 1.5;
-  stroke-opacity: .65;
-  stroke-linecap: round;
-}
-
-.circuit-node {
-  fill: #dff7ff;
-  opacity: .8;
-}
-
-/* Sparks travel outward from processor */
-.circuit-spark {
-  fill: #f2fbff;
-  filter: url(#sparkGlow);
-}
-
-.spark-line {
-  fill: none;
-  stroke: #dff7ff;
-  stroke-width: 1.5;
-  stroke-dasharray: 2 12;
-  stroke-linecap: round;
-  opacity: .65;
-}
-
-/* Reduced motion accessibility */
-@media (prefers-reduced-motion: reduce) {
-  .satellite-orbit,
-  .sun-glow {
-    animation: none;
-  }
-}
-
-    
+    /* =========================================
+       UPDATED THEME: Space Grotesk + Inter
+       Dark Glass + Sky-Blue & Purple Accents
+    ========================================= */
     :root {
-      --navy: #102a43;
-      --blue: #2563eb;
-      --teal: #0f766e;
-      --mint: #a7f3d0;
-      --background: #f8fafc;
-      --white: #ffffff;
-      --text: #334155;
-      --muted: #64748b;
-      --border: #e2e8f0;
+      --bg: #070b14;
+      --surface: rgba(15, 23, 42, 0.72);
+      --surface-alt: #0b1120;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #a855f7;
     }
 
     * {
@@ -159,10 +83,16 @@
     }
 
     body {
-      font-family: 'Inter', sans-serif;
-      background: var(--background);
+      font-family: "Inter", system-ui, sans-serif;
+      background-color: var(--bg);
       color: var(--text);
       line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .logo {
+      font-family: "Space Grotesk", sans-serif;
+      letter-spacing: -0.02em;
     }
 
     a {
@@ -175,15 +105,119 @@
       margin: auto;
     }
 
-    /* Navigation */
+    /* Ambient Background Glow & Grid */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      z-index: -2;
+    }
 
+    .bg-glow {
+      position: fixed;
+      inset: -15% -10% auto;
+      height: 680px;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.2), transparent 45%),
+        radial-gradient(circle at 80% 10%, rgba(168, 85, 247, 0.18), transparent 45%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    /* ===== 1. TOP-LEFT CORNER CPU WITH SPARKING TRACES ===== */
+    .corner-cpu {
+      position: fixed;
+      top: 72px;
+      left: 0;
+      width: min(460px, 65vw);
+      height: min(360px, 50vw);
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.9;
+    }
+
+    @keyframes signal-line-flow {
+      0% {
+        stroke-dashoffset: 600;
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      85% {
+        opacity: 1;
+      }
+      100% {
+        stroke-dashoffset: 0;
+        opacity: 0;
+      }
+    }
+
+    .signal-line {
+      stroke-dasharray: 55 545;
+      stroke-dashoffset: 600;
+      animation: signal-line-flow 2.8s linear infinite;
+      filter: url(#sparkGlow);
+    }
+    .signal-line.d2 { animation-delay: 0.6s; animation-duration: 3.1s; }
+    .signal-line.d3 { animation-delay: 1.2s; animation-duration: 2.6s; }
+    .signal-line.d4 { animation-delay: 1.8s; animation-duration: 3.3s; }
+    .signal-line.d5 { animation-delay: 0.9s; animation-duration: 2.4s; }
+    /* ===== 2. 3D SUN + EARTH (Single Sun, Clean) ===== */
+    .orbit-scene {
+      position: relative;
+      width: 300px;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+
+    .sun-peek {
+      position: absolute;
+      right: 12px;
+      top: 18px;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #fef08a, #fb923c 55%, #f43f5e 100%);
+      box-shadow: 0 0 64px rgba(251, 146, 60, 0.55);
+      z-index: 0;
+      animation: sun-pulse 4s ease-in-out infinite alternate;
+    }
+
+    @keyframes sun-pulse {
+      from { transform: scale(1); opacity: 0.88; }
+      to { transform: scale(1.05); opacity: 1; }
+    }
+
+    .earth-sphere {
+      position: relative;
+      z-index: 20;
+      width: 184px;
+      height: 184px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 72% 28%, #7dd3fc 0%, #0284c7 38%, #0f172a 86%);
+      box-shadow:
+        inset -18px -14px 32px rgba(2, 6, 23, 0.9),
+        0 0 45px rgba(56, 189, 248, 0.35);
+      border: 1px solid rgba(125, 211, 252, 0.25);
+      overflow: hidden;
+    }
+
+    /* Navigation */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255,255,255,0.96);
+      background: rgba(7, 11, 20, 0.78);
       border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(12px);
+      backdrop-filter: blur(16px);
     }
 
     .navbar {
@@ -194,14 +228,14 @@
     }
 
     .logo {
-      color: var(--navy);
+      color: var(--text);
       font-size: 1.35rem;
-      font-weight: 800;
-      letter-spacing: 1px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
     }
 
     .logo span {
-      color: var(--teal);
+      color: var(--accent);
     }
 
     .nav-links {
@@ -212,85 +246,113 @@
     }
 
     .nav-links a {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
       transition: color 0.2s;
     }
 
     .nav-links a:hover {
-      color: var(--teal);
+      color: var(--accent);
     }
 
     .menu-toggle {
       display: none;
       border: 0;
       background: transparent;
-      color: var(--navy);
+      color: var(--text);
       font-size: 1.7rem;
       cursor: pointer;
     }
 
     /* Hero */
-
     .hero {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(120deg, #102a43, #173d5c);
-      color: white;
-      padding: 100px 0;
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      width: 430px;
-      height: 430px;
-      border: 1px solid rgba(167,243,208,0.16);
-      border-radius: 50%;
-      right: -130px;
-      top: -180px;
-      box-shadow:
-        0 0 0 45px rgba(167,243,208,0.035),
-        0 0 0 90px rgba(167,243,208,0.025);
+      padding: 96px 0 84px;
     }
 
     .hero-grid {
       position: relative;
+      z-index: 2;
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
+      grid-template-columns: 1.2fr 0.8fr;
       align-items: center;
-      gap: 65px;
+      gap: 56px;
     }
 
     .eyebrow {
-      color: var(--mint);
+      color: var(--accent);
       font-size: 0.76rem;
       font-weight: 700;
       letter-spacing: 3px;
       text-transform: uppercase;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-gradient {
+      display: inline-block;
+      background: linear-gradient(90deg, #22c55e, #38bdf8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
 
     .hero h1 {
-      font-size: clamp(2.6rem, 5vw, 4.5rem);
-      line-height: 1.12;
-      letter-spacing: -2px;
-      margin-bottom: 22px;
+      font-size: clamp(2.5rem, 5vw, 4.3rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+      background: linear-gradient(90deg, #f8fafc 30%, var(--accent) 75%, var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
 
     .hero h2 {
-      color: #bfdbfe;
-      font-size: clamp(1.2rem, 2vw, 1.65rem);
+      color: #cbd5e1;
+      font-size: clamp(1.15rem, 2vw, 1.55rem);
       font-weight: 500;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .hero-description {
       max-width: 590px;
-      color: #dbeafe;
+      color: var(--muted);
       font-size: 1rem;
       margin-bottom: 30px;
+    }
+
+    /* Glowing light-gold blended with bluish accent for key honors in Hero */
+    .honor-glow {
+      display: inline;
+      font-weight: 600;
+      background: linear-gradient(90deg, #fef08a 0%, #fde68a 48%, #7dd3fc 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 18px rgba(253, 224, 71, 0.35), 0 0 28px rgba(56, 189, 248, 0.25);
+      filter: drop-shadow(0 0 8px rgba(253, 224, 71, 0.28));
+    }
+
+    /* Full glowing gold for champions, medals, and board rank */
+    .honor-gold {
+      display: inline;
+      font-weight: 600;
+      background: linear-gradient(90deg, #fef9c3 0%, #facc15 55%, #fde047 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 10px rgba(250, 204, 21, 0.45));
+    }
+
+    /* Glowing blue highlight for key About mentions */
+    .about-glow-blue {
+      display: inline;
+      font-weight: 600;
+      color: #7dd3fc;
+      text-shadow: 0 0 14px rgba(56, 189, 248, 0.65), 0 0 28px rgba(56, 189, 248, 0.35);
+      filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
     }
 
     .hero-buttons {
@@ -302,73 +364,64 @@
     .btn {
       display: inline-block;
       padding: 13px 22px;
-      border-radius: 7px;
+      border-radius: 10px;
       font-size: 0.9rem;
-      font-weight: 700;
-      transition: 0.2s;
+      font-weight: 600;
+      transition: transform 0.2s, border-color 0.2s, filter 0.2s;
     }
 
     .btn-primary {
-      background: var(--mint);
-      color: var(--navy);
+      background: linear-gradient(90deg, var(--accent), #67e8f9);
+      color: #04101c;
+      box-shadow: 0 8px 24px -6px rgba(56, 189, 248, 0.4);
     }
 
     .btn-primary:hover {
-      background: white;
       transform: translateY(-2px);
+      filter: brightness(1.08);
     }
 
     .btn-outline {
-      border: 1px solid rgba(255,255,255,0.5);
-      color: white;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      backdrop-filter: blur(10px);
     }
 
     .btn-outline:hover {
-      background: rgba(255,255,255,0.1);
+      border-color: rgba(56, 189, 248, 0.5);
+      transform: translateY(-2px);
     }
 
-    .portrait-wrapper {
-      position: relative;
-      max-width: 350px;
-      margin: auto;
-    }
-
-    .portrait-frame {
-      position: relative;
-      padding: 10px;
-      border: 1px solid rgba(167,243,208,0.65);
-      border-radius: 22px;
-      background: rgba(255,255,255,0.08);
-      transform: rotate(2deg);
-    }
-
-    .portrait-frame img {
-      display: block;
-      width: 100%;
-      height: 430px;
-      object-fit: cover;
-      object-position: center 24%;
-      border-radius: 15px;
-      transform: rotate(-2deg);
+    .hero-right-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
     }
 
     .portrait-label {
-      position: absolute;
-      bottom: -17px;
-      left: -22px;
-      background: var(--mint);
-      color: var(--navy);
-      padding: 10px 17px;
-      border-radius: 7px;
+      background: var(--surface);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      padding: 8px 18px;
+      border-radius: 999px;
       font-size: 0.78rem;
-      font-weight: 700;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      font-weight: 600;
+      backdrop-filter: blur(10px);
     }
 
     /* General sections */
-
     section {
-      padding: 85px 0;
+      padding: 82px 0;
+    }
+
+    .about,
+    .achievements,
+    .contact {
+      background: rgba(15, 23, 42, 0.35);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
     .section-heading {
@@ -377,12 +430,12 @@
     }
 
     .section-heading .eyebrow {
-      color: var(--teal);
+      color: var(--accent);
       margin-bottom: 9px;
     }
 
     .section-heading h2 {
-      color: var(--navy);
+      color: var(--text);
       font-size: clamp(1.8rem, 3vw, 2.5rem);
       margin-bottom: 12px;
     }
@@ -393,12 +446,6 @@
       margin: auto;
     }
 
-    /* About */
-
-    .about {
-      background: white;
-    }
-
     .about-content {
       max-width: 820px;
       margin: auto;
@@ -406,12 +453,64 @@
     }
 
     .about-content p {
-      color: var(--text);
+      color: #cbd5e1;
       font-size: 1.03rem;
     }
 
-    /* Interests */
+    /* Portrait Layout inside About Section */
+    .about-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      align-items: center;
+      gap: 44px;
+      max-width: 920px;
+      margin: auto;
+    }
 
+    .portrait-card {
+      position: relative;
+      padding: 10px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.35), rgba(168, 85, 247, 0.3));
+      box-shadow: 0 20px 45px -15px rgba(56, 189, 248, 0.25);
+    }
+
+    .portrait-card img {
+      display: block;
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 15px;
+      background: #0f172a;
+    }
+
+    .about-text-block {
+      text-align: left;
+    }
+
+    .about-text-block p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 720px) {
+      .about-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        text-align: center;
+      }
+      .portrait-card {
+        max-width: 260px;
+        margin: auto;
+      }
+      .about-text-block {
+        text-align: center;
+      }
+    }
+
+    /* Grids & Glass Cards */
     .interest-grid,
     .card-grid {
       display: grid;
@@ -419,19 +518,25 @@
       gap: 20px;
     }
 
+    .card-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
     .interest-card,
     .content-card {
-      background: white;
+      background: var(--surface);
+      backdrop-filter: blur(12px);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 16px;
       padding: 26px 22px;
-      transition: transform 0.2s, box-shadow 0.2s;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
     .interest-card:hover,
     .content-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 30px rgba(16,42,67,0.08);
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 12px 30px -10px rgba(56, 189, 248, 0.16);
     }
 
     .interest-icon {
@@ -439,477 +544,243 @@
       height: 48px;
       display: grid;
       place-items: center;
-      background: #d1fae5;
-      color: var(--teal);
-      border-radius: 10px;
-      font-size: 1.3rem;
-      font-weight: 800;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--accent);
+      border-radius: 12px;
+      font-size: 1.25rem;
+      font-weight: 700;
       margin-bottom: 18px;
     }
 
     .interest-card h3,
     .content-card h3 {
-      color: var(--navy);
-      font-size: 1.05rem;
+      color: var(--text);
+      font-size: 1.08rem;
       margin-bottom: 9px;
     }
 
     .interest-card p,
     .content-card p {
       color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    /* Achievements and other content */
-
-    .achievements {
-      background: white;
-    }
-
-    .card-grid {
-      grid-template-columns: repeat(3, 1fr);
+      font-size: 0.92rem;
     }
 
     .content-card {
-      border-top: 3px solid var(--teal);
+      border-top: 3px solid var(--accent);
     }
 
     .card-tag {
       display: inline-block;
-      background: #ccfbf1;
-      color: #115e59;
-      border-radius: 30px;
-      padding: 4px 10px;
+      background: rgba(168, 85, 247, 0.14);
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      color: #d8b4fe;
+      border-radius: 999px;
+      padding: 4px 11px;
       font-size: 0.72rem;
-      font-weight: 700;
+      font-weight: 600;
       margin-bottom: 14px;
     }
 
-    .text-link {
-      display: inline-block;
-      color: var(--teal);
-      font-size: 0.88rem;
-      font-weight: 700;
-      margin-top: 15px;
-    }
-
     /* Learning journey */
-
     .journey-box {
-      max-width: 800px;
+      max-width: 820px;
       margin: auto;
-      padding: 32px;
-      background: linear-gradient(120deg, #102a43, #174766);
-      color: white;
-      border-radius: 15px;
+      padding: 36px;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(30, 41, 59, 0.72));
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 20px;
       text-align: center;
     }
 
-    .journey-box h3 {
-      font-size: 1.5rem;
-      margin-bottom: 12px;
+    /* Highlights Strip & Achievement Lists */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 32px;
     }
 
-    .journey-box p {
-      color: #dbeafe;
-    }
-
-    /* Contact */
-
-    .contact {
-      background: white;
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 16px;
       text-align: center;
+      backdrop-filter: blur(12px);
+    }
+
+    .stat-box .stat-num {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .stat-box .stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .ach-list {
+      list-style: none;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: left;
+    }
+
+    .ach-list li {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      padding-left: 14px;
+      position: relative;
+      line-height: 1.55;
+    }
+
+    .ach-list li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    .ach-list li strong {
+      color: #f8fafc;
     }
 
     .contact-links {
       display: flex;
-      justify-content: center;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 14px;
-      margin-top: 25px;
     }
 
     .contact-link {
-      display: inline-block;
-      padding: 11px 20px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 7px;
-      color: var(--navy);
+      color: var(--text);
+      font-size: 0.92rem;
       font-weight: 600;
-      font-size: 0.9rem;
-      transition: 0.2s;
+      transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
     .contact-link:hover {
-      background: var(--teal);
-      color: white;
-      border-color: var(--teal);
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.55);
+      color: var(--accent);
     }
-
-    /* Footer */
-
-    footer {
-      background: #0b1f33;
-      color: #cbd5e1;
-      text-align: center;
-      padding: 25px 0;
-      font-size: 0.85rem;
-    }
-
-    footer span {
-      color: var(--mint);
-    }
-
-    /* Responsive design */
 
     @media (max-width: 850px) {
-      .hero-grid {
-        grid-template-columns: 1fr 0.8fr;
-        gap: 35px;
-      }
-
-      .interest-grid {
+      .stats-strip {
         grid-template-columns: repeat(2, 1fr);
       }
+    }
 
-      .card-grid {
-        grid-template-columns: repeat(2, 1fr);
+    @media (max-width: 480px) {
+      .stats-strip {
+        grid-template-columns: 1fr;
       }
     }
 
     @media (max-width: 650px) {
-      .navbar {
-        min-height: 65px;
-      }
-
-      .menu-toggle {
-        display: block;
-      }
-
+      .navbar { min-height: 65px; }
+      .menu-toggle { display: block; }
       .nav-links {
         display: none;
         position: absolute;
         top: 65px;
         left: 0;
         width: 100%;
-        background: white;
+        background: rgba(7, 11, 20, 0.96);
         padding: 20px 5%;
         flex-direction: column;
         align-items: flex-start;
         gap: 18px;
         border-bottom: 1px solid var(--border);
       }
-
-      .nav-links.active {
-        display: flex;
-      }
-
-      .hero {
-        padding: 65px 0 75px;
-      }
-
-      .hero-grid {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 45px;
-      }
-
-      .hero-description {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .hero-buttons {
-        justify-content: center;
-      }
-
-      .portrait-wrapper {
-        width: min(75%, 300px);
-      }
-
-      .portrait-frame img {
-        height: 360px;
-      }
-
-      section {
-        padding: 65px 0;
-      }
-
-      .interest-grid,
-      .card-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .journey-box {
-        padding: 25px 20px;
-      }
+      .nav-links.active { display: flex; }
+      .hero { padding: 65px 0 75px; }
+      .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 45px; }
+      .hero-description { margin-left: auto; margin-right: auto; }
+      .hero-buttons { justify-content: center; }
+      section { padding: 65px 0; }
+      .interest-grid, .card-grid { grid-template-columns: 1fr; }
+      .journey-box { padding: 25px 20px; }
     }
-    
-  @media (max-width: 650px) {
-    .hero-visual {
-      opacity: .55;
-    }
-  
-    .satellite-orbit {
-      animation-duration: 30s;
-    }
-  
-    .hero {
-      overflow: hidden;
-    }
-  }
-    
-/* =========================================
-   AMMAR PORTFOLIO — NAVY & GREEN THEME
-   Design update: Version 2.0
-========================================= */
-
-:root {
-  --navy: #071426;
-  --blue: #62a9ff;
-  --teal: #65d6a0;
-  --mint: #65d6a0;
-
-  --background: #071426;
-  --white: #10243b;
-  --text: #edf4ff;
-  --muted: #a3b3c9;
-  --border: rgba(174, 202, 235, .13);
-}
-
-/* Typography */
-body {
-  font-family: "DM Sans", sans-serif;
-  background: var(--background);
-  color: var(--text);
-}
-
-h1, h2, h3, .logo {
-  font-family: "Manrope", sans-serif;
-}
-
-/* Navigation */
-header {
-  background: rgba(7, 20, 38, .88);
-  border-bottom: 1px solid var(--border);
-  backdrop-filter: blur(18px);
-}
-
-.logo {
-  color: #edf4ff;
-  letter-spacing: -.5px;
-}
-
-.logo span {
-  color: var(--green, #65d6a0);
-}
-
-.nav-links a {
-  color: #a3b3c9;
-}
-
-.nav-links a:hover {
-  color: #65d6a0;
-}
-
-.menu-toggle {
-  color: #edf4ff;
-}
-
-/* Hero */
-.hero {
-  background:
-    radial-gradient(ellipse at 75% 48%, rgba(26,93,139,.20), transparent 42%),
-    linear-gradient(130deg, #071426, #0b1d33 70%, #0b2538);
-  color: #edf4ff;
-}
-
-.hero h1 {
-  color: #edf4ff;
-  font-weight: 800;
-}
-
-.hero h2 {
-  color: #b9d8f8;
-}
-
-.hero-description {
-  color: #a3b3c9;
-}
-
-.eyebrow {
-  color: #65d6a0;
-}
-
-/* Buttons */
-.btn-primary {
-  background: #65d6a0;
-  color: #071426;
-}
-
-.btn-primary:hover {
-  background: #edf4ff;
-  color: #071426;
-}
-
-.btn-outline {
-  border-color: rgba(174,202,235,.35);
-  color: #edf4ff;
-}
-
-.btn-outline:hover {
-  background: rgba(98,169,255,.12);
-  border-color: #62a9ff;
-}
-
-/* Portrait */
-.portrait-frame {
-  border-color: rgba(101,214,160,.55);
-  background: rgba(255,255,255,.035);
-}
-
-.portrait-label {
-  background: #65d6a0;
-  color: #071426;
-}
-
-/* All sections */
-section {
-  background-color: #071426;
-}
-
-.about,
-.achievements,
-.contact {
-  background: #0b1d33;
-}
-
-/* Section headings */
-.section-heading h2 {
-  color: #edf4ff;
-}
-
-.section-heading p {
-  color: #a3b3c9;
-}
-
-.section-heading .eyebrow {
-  color: #65d6a0;
-}
-
-/* About */
-.about-content p {
-  color: #b6c6d9;
-}
-
-/* Cards */
-.interest-card,
-.content-card {
-  background: #10243b;
-  border: 1px solid rgba(174,202,235,.13);
-  box-shadow: none;
-}
-
-.interest-card:hover,
-.content-card:hover {
-  border-color: rgba(101,214,160,.5);
-  box-shadow: 0 12px 30px rgba(0,0,0,.18);
-}
-
-.interest-icon {
-  background: #183a4c;
-  color: #65d6a0;
-}
-
-.interest-card h3,
-.content-card h3 {
-  color: #edf4ff;
-}
-
-.interest-card p,
-.content-card p {
-  color: #a3b3c9;
-}
-
-.content-card {
-  border-top: 3px solid #65d6a0;
-}
-
-.card-tag {
-  background: rgba(101,214,160,.12);
-  color: #65d6a0;
-}
-
-.text-link {
-  color: #62a9ff;
-}
-
-/* Learning journey */
-.journey-box {
-  background: linear-gradient(120deg, #10243b, #173b54);
-  border: 1px solid rgba(101,214,160,.18);
-}
-
-.journey-box h3 {
-  color: #edf4ff;
-}
-
-.journey-box p {
-  color: #b6c6d9;
-}
-
-/* Contact */
-.contact-link {
-  background: #10243b;
-  border-color: rgba(174,202,235,.15);
-  color: #edf4ff;
-}
-
-.contact-link:hover {
-  background: #65d6a0;
-  color: #071426;
-  border-color: #65d6a0;
-}
-
-/* Footer */
-footer {
-  background: #050f1d;
-  color: #a3b3c9;
-}
-
-footer span {
-  color: #65d6a0;
-}
-
-/* Mobile navigation */
-@media (max-width: 650px) {
-  .nav-links {
-    background: #0b1d33;
-    border-bottom: 1px solid rgba(174,202,235,.13);
-  }
-
-  .nav-links a {
-    color: #edf4ff;
-  }
-}
-
-/* Accessibility */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
-  
   </style>
 </head>
-
 <body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- 1. Top-Left Corner AI CPU with Non-Overlapping Signal Lines -->
+  <div class="corner-cpu" aria-hidden="true">
+    <svg viewBox="0 0 460 360" style="width:100%;height:100%;">
+      <defs>
+        <linearGradient id="cornerChipGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#1e293b" />
+          <stop offset="100%" stop-color="#0f172a" />
+        </linearGradient>
+        <filter id="sparkGlow" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="2.5" result="blur" />
+          <feMerge>
+            <feMergeNode in="blur" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+      </defs>
+
+      <!-- Static Traces (non-overlapping parallel lanes radiating right & down from top-left) -->
+      <g fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M96 34 H210 L240 64 H420" />
+        <path d="M96 62 H175 L215 102 H355" />
+        <path d="M96 86 H142 L188 132 H290" />
+        <path d="M80 96 V155 L120 195 V310" />
+        <path d="M52 96 V220 L80 248 V340" />
+        <path d="M26 96 V175 L46 195 V260" />
+      </g>
+
+      <!-- Real-time Moving Signal Lines (no dots, no overlaps) -->
+      <g fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path class="signal-line" stroke="#38bdf8" d="M96 34 H210 L240 64 H420" />
+        <path class="signal-line d2" stroke="#a855f7" d="M96 62 H175 L215 102 H355" />
+        <path class="signal-line d3" stroke="#22d3ee" d="M96 86 H142 L188 132 H290" />
+        <path class="signal-line d4" stroke="#38bdf8" d="M80 96 V155 L120 195 V310" />
+        <path class="signal-line d5" stroke="#a855f7" d="M52 96 V220 L80 248 V340" />
+        <path class="signal-line d2" stroke="#22d3ee" d="M26 96 V175 L46 195 V260" />
+      </g>
+
+      <!-- Trace End Nodes -->
+      <g>
+        <circle cx="420" cy="64" r="3" fill="#38bdf8" />
+        <circle cx="355" cy="102" r="3" fill="#a855f7" />
+        <circle cx="290" cy="132" r="3" fill="#22d3ee" />
+        <circle cx="120" cy="310" r="3" fill="#38bdf8" />
+        <circle cx="80" cy="340" r="3" fill="#a855f7" />
+        <circle cx="46" cy="260" r="3" fill="#22d3ee" />
+      </g>
+
+      <!-- Corner AI Processor -->
+      <g class="chip-glow">
+        <rect x="14" y="14" width="82" height="82" rx="14" fill="url(#cornerChipGrad)" stroke="#38bdf8" stroke-width="1.6" />
+        <rect x="26" y="26" width="58" height="58" rx="8" fill="rgba(56,189,248,0.08)" stroke="rgba(168,85,247,0.45)" stroke-width="1.2" />
+        <text x="55" y="54" text-anchor="middle" fill="#f8fafc" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">AI</text>
+        <text x="55" y="69" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="8" font-weight="600" letter-spacing="1.5">CPU</text>
+      </g>
+    </svg>
+  </div>
 
   <!-- Navigation -->
   <header>
     <div class="container navbar">
-      <a href="#home" class="logo">AMMAR<span>.</span></a>
+      <a href="#home" class="logo">AMMAR</a>
 
       <button class="menu-toggle" id="menuToggle"
         aria-label="Toggle navigation" aria-expanded="false">
@@ -918,6 +789,7 @@ footer span {
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#interests">Interests</a></li>
         <li><a href="#achievements">Achievements</a></li>
         <li><a href="#research">Research</a></li>
@@ -931,292 +803,20 @@ footer span {
 
     <!-- Hero -->
     <section class="hero" id="home">
-      
-<!-- ===== SPACE + MOTHERBOARD ANIMATION ===== -->
-
-
-<!-- ===== REPOSITIONED HERO SPACE BACKGROUND ===== -->
-
-<svg class="hero-visual"
-     viewBox="0 0 1440 600"
-     preserveAspectRatio="xMidYMid slice"
-     aria-hidden="true">
-
-  <defs>
-    <radialGradient id="earthGradient" cx="35%" cy="30%">
-      <stop offset="0%" stop-color="#527b94"/>
-      <stop offset="70%" stop-color="#1f425b"/>
-      <stop offset="100%" stop-color="#102a43"/>
-    </radialGradient>
-
-    <radialGradient id="sunGradient">
-      <stop offset="0%" stop-color="#fff"/>
-      <stop offset="25%" stop-color="#e5f8ff"/>
-      <stop offset="60%" stop-color="#b9e8ff" stop-opacity=".5"/>
-      <stop offset="100%" stop-color="#b9e8ff" stop-opacity="0"/>
-    </radialGradient>
-
-    <filter id="sparkGlow" x="-300%" y="-300%" width="600%" height="600%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-  </defs>
-
-
-  <!-- =================================
-       1. MOTHERBOARD: TOP-LEFT CORNER
-  ================================== -->
-
-  <g opacity=".8">
-
-    <!-- Processor glow -->
-    <circle cx="105" cy="105" r="115"
-      fill="#dff7ff" opacity=".10" filter="url(#softGlow)"/>
-
-    <!-- Radial traces -->
-    <g fill="none" stroke="#9bcde2"
-       stroke-width="1.3" stroke-opacity=".48"
-       stroke-linecap="round" stroke-linejoin="round">
-
-      <!-- Top traces -->
-      <path d="M105 105 V30 H75 V0"/>
-      <path d="M105 105 L125 65 V15 H160 V0"/>
-      <path d="M105 105 L150 75 V35 H205 V0"/>
-      <path d="M105 105 L80 65 H35 V20"/>
-
-      <!-- Left traces -->
-      <path d="M105 105 H45 V75 H0"/>
-      <path d="M105 105 L65 125 H25 V165 H0"/>
-      <path d="M105 105 L55 95 H0"/>
-      <path d="M105 105 L70 145 H45 V185"/>
-
-      <!-- Right traces -->
-      <path d="M105 105 H175 V80 H225 V45"/>
-      <path d="M105 105 L155 125 H205 V155 H255"/>
-      <path d="M105 105 L145 145 H185 V180"/>
-      <path d="M105 105 L195 105 H250"/>
-
-      <!-- Lower traces -->
-      <path d="M105 105 V160 H75 V195"/>
-      <path d="M105 105 L125 155 V195 H160"/>
-      <path d="M105 105 L65 160 V205 H25"/>
-
-    </g>
-
-    <!-- Brighter trace highlights -->
-    <g fill="none" stroke="#dff7ff"
-       stroke-width="1.5" stroke-opacity=".5">
-      <path d="M105 105 H175 V80 H225"/>
-      <path d="M105 105 L65 125 H25 V165"/>
-      <path d="M105 105 L125 65 V15 H160"/>
-    </g>
-
-    <!-- Processor pins -->
-    <g stroke="#dff7ff" stroke-width="2">
-      <path d="
-        M85 70 V62 M100 70 V62 M115 70 V62 M130 70 V62
-        M85 140 V148 M100 140 V148 M115 140 V148 M130 140 V148
-        M70 85 H62 M70 100 H62 M70 115 H62
-        M140 85 H148 M140 100 H148 M140 115 H148"/>
-    </g>
-
-    <!-- Processor chip -->
-    <rect x="75" y="75" width="60" height="60"
-      rx="4" fill="#1f425b"
-      stroke="#dff7ff" stroke-width="2"/>
-
-    <rect x="86" y="86" width="38" height="38"
-      rx="3" fill="#bcecff"/>
-
-    <rect x="97" y="97" width="16" height="16"
-      rx="3" fill="#fff" filter="url(#sparkGlow)"/>
-
-    <!-- Trace nodes -->
-    <g fill="#eafaff">
-      <circle cx="75" cy="0" r="2.5"/>
-      <circle cx="160" cy="0" r="2.5"/>
-      <circle cx="205" cy="0" r="2.5"/>
-      <circle cx="0" cy="75" r="2.5"/>
-      <circle cx="0" cy="165" r="2.5"/>
-      <circle cx="225" cy="45" r="2.5"/>
-      <circle cx="255" cy="155" r="2.5"/>
-      <circle cx="160" cy="195" r="2.5"/>
-    </g>
-
-    <!-- Sparks moving OUTWARD from processor -->
-    <g fill="#fff" filter="url(#sparkGlow)">
-
-      <circle r="3">
-        <animateMotion dur="2.5s" repeatCount="indefinite"
-          path="M105 105 H175 V80 H225 V45"/>
-      </circle>
-
-      <circle r="2.5">
-        <animateMotion dur="3s" begin="-1s" repeatCount="indefinite"
-          path="M105 105 L65 125 H25 V165 H0"/>
-      </circle>
-
-      <circle r="2.5">
-        <animateMotion dur="2.8s" begin="-1.5s" repeatCount="indefinite"
-          path="M105 105 L125 65 V15 H160 V0"/>
-      </circle>
-
-      <circle r="2.5">
-        <animateMotion dur="3.2s" begin="-.6s" repeatCount="indefinite"
-          path="M105 105 L155 125 H205 V155 H255"/>
-      </circle>
-
-      <circle r="2.5">
-        <animateMotion dur="2.7s" begin="-2s" repeatCount="indefinite"
-          path="M105 105 V160 H75 V195"/>
-      </circle>
-
-    </g>
-  </g>
-
-
-  <!-- =================================
-       2. SUN: BEHIND THE EARTH
-  ================================== -->
-
-  <g>
-    <circle cx="785" cy="125" r="105"
-      fill="url(#sunGradient)"/>
-
-    <circle cx="785" cy="125" r="17"
-      fill="#f3fbff" filter="url(#softGlow)"/>
-
-    <circle cx="785" cy="125" r="10"
-      fill="#ffffff"/>
-  </g>
-
-
-  <!-- =================================
-       3. EARTH: CENTER OF HERO
-  ================================== -->
-
-  <ellipse cx="820" cy="300" rx="75" ry="31"
-    transform="rotate(-22 820 300)"
-    fill="none" stroke="#a9dff5"
-    stroke-opacity=".45" stroke-dasharray="3 6"/>
-
-  <!-- Atmospheric glow -->
-  <circle cx="820" cy="300" r="65"
-    fill="none" stroke="#b9e8ff"
-    stroke-width="5" opacity=".16"/>
-
-  <!-- Earth -->
-  <circle cx="820" cy="300" r="57"
-    fill="url(#earthGradient)"
-    stroke="#9bcde2" stroke-width="1.5"/>
-
-  <!-- Continents -->
-  <g fill="#668ba0" opacity=".8">
-    <path d="M789 265 L804 254 L819 262 L815 276
-      L799 283 L791 296 L780 285 Z"/>
-    <path d="M828 263 L846 271 L852 286
-      L842 297 L837 316 L822 325 L814 307 L820 288 Z"/>
-    <path d="M787 308 L802 300 L813 313
-      L807 332 L792 337 L781 322 Z"/>
-  </g>
-
-  <!-- Atmosphere highlight -->
-  <path d="M778 265 A57 57 0 0 1 847 252"
-    fill="none" stroke="#e5f8ff"
-    stroke-width="2.5" opacity=".6"/>
-
-
-  <!-- =================================
-       4. SATELLITE: REVOLVING AROUND EARTH
-       Its orbit stays left of portrait.
-  ================================== -->
-
-  <ellipse cx="820" cy="300" rx="72" ry="32"
-    transform="rotate(-22 820 300)"
-    fill="none" stroke="#d7f2ff"
-    stroke-opacity=".32" stroke-width="1"/>
-
-  <g>
-    <animateTransform
-      attributeName="transform"
-      type="rotate"
-      from="0 820 300"
-      to="360 820 300"
-      dur="12s"
-      repeatCount="indefinite"/>
-
-    <!-- Satellite positioned on orbit -->
-    <g transform="translate(892 300)">
-
-      <!-- Left solar panel -->
-      <polygon points="-37,-10 -13,-15 -13,15 -37,10"
-        fill="#1f425b" stroke="#d5f2ff" stroke-width="1.4"/>
-
-      <path d="M-30 -12 V12 M-22 -14 V14 M-37 0 H-13"
-        stroke="#9cc9df" stroke-width="1"/>
-
-      <!-- Right solar panel -->
-      <polygon points="13,-15 37,-10 37,10 13,15"
-        fill="#1f425b" stroke="#d5f2ff" stroke-width="1.4"/>
-
-      <path d="M21 -13 V13 M29 -11 V11 M13 0 H37"
-        stroke="#9cc9df" stroke-width="1"/>
-
-      <!-- Connectors -->
-      <path d="M-13 0 H-7 M7 0 H13"
-        stroke="#eafaff" stroke-width="3"/>
-
-      <!-- 3D main body -->
-      <polygon points="-8,-16 5,-22 15,-15 15,14 5,21 -8,14"
-        fill="#7999ad" stroke="#eafaff" stroke-width="1.3"/>
-
-      <polygon points="-8,-16 5,-22 5,14 -8,14"
-        fill="#d9edf5"/>
-
-      <polygon points="5,-22 15,-15 15,14 5,21"
-        fill="#355c73"/>
-
-      <!-- Camera -->
-      <circle cx="0" cy="-3" r="4"
-        fill="#163b55" stroke="#fff" stroke-width="1"/>
-
-      <circle cx="0" cy="-3" r="1.5" fill="#fff"/>
-
-      <!-- Antenna -->
-      <path d="M5 -21 L13 -31"
-        stroke="#fff" stroke-width="1.5"/>
-      <circle cx="13" cy="-31" r="2" fill="#fff"/>
-
-    </g>
-  </g>
-
-</svg>
-
-<!-- ===== END BACKGROUND ===== -->
-
-<!-- ===== END ANIMATED BACKGROUND ===== -->
-
       <div class="container hero-grid">
 
         <div class="hero-content">
-          <p class="eyebrow">Academic Portfolio</p>
+          <p class="eyebrow"><span class="eyebrow-gradient">Aspiring Researcher</span></p>
 
           <h1>Ammar Ibnu Shamim</h1>
 
-          <h2>Exploring Science, Technology & Innovation.</h2>
+          <h2>Exploring Mathematics, Physics, Computer Science &amp; Artificial Intelligence.</h2>
 
           <p class="hero-description">
-            An aspiring researcher with interests in mathematics,
-            physics, computer science, and artificial intelligence.
-            Curious about ideas, driven by learning, and motivated
-            to explore new possibilities.
+            Student at Notre Dame College, Bangladesh, and multi-Olympiad competitor. Recognized as
+            <span class="honor-glow">SSC '26 overall</span> <span class="honor-gold">Dhaka Education Board, 2nd</span> (GPA 5.00, University Laboratory School &amp; College),
+            <span class="honor-glow">Marks Active School Genius</span> <span class="honor-gold">National Champion</span>, and
+            <span class="honor-glow">International Coding Olympiad</span> <span class="honor-gold">Bronze Medalist</span>.
           </p>
 
           <div class="hero-buttons">
@@ -1230,12 +830,23 @@ footer span {
           </div>
         </div>
 
-        <div class="portrait-wrapper">
-          <div class="portrait-frame">
-            <img
-              src="ammar-portrait.jpg"
-              alt="Portrait of Ammar Ibnu Shamim">
+        <!-- 2. Right Side: Single 3D Sun + Earth -->
+        <div class="hero-right-visual">
+          <div class="orbit-scene" aria-label="3D Sun and Earth">
+            <!-- Back Layer: Single Peeking Sun -->
+            <div class="sun-peek"></div>
+
+            <!-- Front Layer: Earth -->
+            <div class="earth-sphere">
+              <svg viewBox="0 0 200 200" style="width:100%;height:100%;opacity:0.55;">
+                <path d="M40 72 Q78 58 108 92 T162 110" fill="none" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round" />
+                <path d="M28 118 Q72 146 122 134 T174 148" fill="none" stroke="#bae6fd" stroke-width="2.5" stroke-linecap="round" />
+                <ellipse cx="100" cy="100" rx="96" ry="30" fill="none" stroke="rgba(186,230,253,0.35)" stroke-width="1.2" />
+                <ellipse cx="100" cy="100" rx="96" ry="62" fill="none" stroke="rgba(186,230,253,0.22)" stroke-width="1" />
+              </svg>
+            </div>
           </div>
+
           <div class="portrait-label">
             Science & Technology Enthusiast
           </div>
@@ -1252,15 +863,58 @@ footer span {
           <h2>About Me</h2>
         </div>
 
-        <div class="about-content">
+        <div class="about-layout">
+          <div class="portrait-card">
+            <img
+              src="ammar-portrait.jpg"
+              alt="Portrait of Ammar Ibnu Shamim"
+              onerror="this.onerror=null;this.src='https://placehold.co/400x480/0f172a/38bdf8?text=ammar-portrait.jpg';">
+          </div>
+
+          <div class="about-text-block">
+            <p>
+              What governs the laws of nature—and how can mathematical structure and intelligent computation help us decode them? I am a Grade 11 student at <strong class="about-glow-blue">Notre Dame College, Bangladesh</strong>, and an aspiring researcher driven by mathematics, physics, computer science, and artificial intelligence. My academic track record includes achieving a GPA of 5.00 and securing overall <strong class="about-glow-blue">2nd position in the Dhaka Education Board (SSC 2026)</strong>, as well as placing first nationwide among roughly 100,000 participants in <em>Marks Active School Genius</em> (powered by 10 Minute School) with a BDT 150,000 scholarship. Beyond examinations, I learn through rigorous problem solving, theoretical study, coding, and experimentation—reflected across national and international Olympiads, with the long-term goal of pursuing Computer Science at a leading international university and advancing research in AI.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Academic Foundation</p>
+          <h2>Education</h2>
           <p>
-            Welcome to my academic portfolio. I am a student
-            interested in understanding the world through science,
-            mathematics, and technology. I enjoy exploring challenging
-            ideas, learning new skills, and participating in academic
-            activities. This website documents my educational journey,
-            achievements, interests, and projects.
+            Higher secondary studies at Notre Dame College, Bangladesh, grounded in a GPA 5.00 SSC 2026 record (overall 2nd in Dhaka Education Board), Olympiad training, and independent scientific inquiry.
           </p>
+        </div>
+
+        <div class="card-grid">
+          <div class="content-card">
+            <span class="card-tag">Grade 11 · Current</span>
+            <h3>Notre Dame College, Bangladesh</h3>
+            <p>
+              Higher Secondary Certificate (HSC) track focusing on mathematics, physics, computer science, and research-oriented problem solving.
+            </p>
+          </div>
+
+          <div class="content-card">
+            <span class="card-tag">SSC 2026</span>
+            <h3>University Laboratory School &amp; College</h3>
+            <p>
+              Completed Secondary School Certificate (SSC 2026) with GPA 5.00, securing overall 2nd position in the Dhaka Education Board, and awarded the Government Talentpool Scholarship.
+            </p>
+          </div>
+
+          <div class="content-card">
+            <span class="card-tag">Research &amp; Olympiads</span>
+            <h3>Independent &amp; Olympiad Inquiry</h3>
+            <p>
+              Complementary training through BdPhO, national STEM competitions, coding, and early exploration in artificial intelligence.
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -1318,33 +972,59 @@ footer span {
           </p>
         </div>
 
+        <!-- Quick Highlights Strip -->
+        <div class="stats-strip">
+          <div class="stat-box">
+            <div class="stat-num">National #1</div>
+            <div class="stat-label">Among 1 Lakh Participants</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">Rank 12</div>
+            <div class="stat-label">BdAIO National Round</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">HM & Camper</div>
+            <div class="stat-label">BdPhO National Round</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">25+ Events</div>
+            <div class="stat-label">Olympiads, Competitions &amp; Scholarships</div>
+          </div>
+        </div>
+
         <div class="card-grid">
 
           <div class="content-card">
-            <span class="card-tag">Olympiads</span>
-            <h3>Olympiad Participation</h3>
-            <p>
-              A record of participation and achievements in
-              mathematics, physics, and other academic competitions.
-            </p>
+            <span class="card-tag">National & Global</span>
+            <h3>Major Honors & Essays</h3>
+            <ul class="ach-list">
+              <li><strong>Marks Active School Genius:</strong> National Champion (Senior Category) among 1 lakh participants.</li>
+              <li><strong>Immerse Education Essay:</strong> Merit Scholarship Winner.</li>
+              <li><strong>IYMC:</strong> Preliminary Winner (International Youth Math Challenge).</li>
+              <li><strong>ILO:</strong> Preliminary Winner (International Linguistics Olympiad).</li>
+            </ul>
           </div>
 
           <div class="content-card">
-            <span class="card-tag">Recognition</span>
-            <h3>Awards & Certificates</h3>
-            <p>
-              Selected awards, recognitions, and certificates
-              earned through academic activities.
-            </p>
+            <span class="card-tag">Physics, AI & CS</span>
+            <h3>STEM & Tech Olympiads</h3>
+            <ul class="ach-list">
+              <li><strong>BdPhO:</strong> Regional Winner (3×), National Honorable Mention & National Camper.</li>
+              <li><strong>BdAIO:</strong> Regional Winner, National Participant (Rank 12).</li>
+              <li><strong>NHSPC:</strong> Regional Winner (2nd), National Participant.</li>
+              <li><strong>BdRO:</strong> Selection Winner.</li>
+            </ul>
           </div>
 
           <div class="content-card">
-            <span class="card-tag">Education</span>
-            <h3>Academic Milestones</h3>
-            <p>
-              Important milestones from my school and college
-              education.
-            </p>
+            <span class="card-tag">Math & Sciences</span>
+            <h3>Core Science Olympiads</h3>
+            <ul class="ach-list">
+              <li><strong>BdMO:</strong> Regional Winner (1st RU twice, 2nd RU once), National Participant.</li>
+              <li><strong>BdBO:</strong> Regional Winner (1st RU twice), National Participant.</li>
+              <li><strong>BdJSO:</strong> Regional Winner, National Participant.</li>
+              <li><strong>BdWLO (Wildlife):</strong> Regional Champion, National Participant.</li>
+            </ul>
           </div>
 
         </div>
@@ -1461,58 +1141,39 @@ footer span {
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Get Connected</p>
-          <h2>Contact & Profiles</h2>
+          <h2>Contact &amp; Profiles</h2>
           <p>
-            Explore my coding work and academic journey.
+            Feel free to reach out to me for any educational and academic discussions, research collaborations, or Olympiad exchange.
           </p>
         </div>
 
         <div class="contact-links">
-          <a
-            class="contact-link"
-            href="https://github.com/ammar2025-bd"
-            target="_blank"
-            rel="noopener noreferrer">
-            GitHub ↗
-          </a>
-
-          <a class="contact-link" href="#home">
-            Back to Top ↑
-          </a>
+          <a href="https://github.com/ammar2025-bd" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub</a>
+          <a href="https://www.linkedin.com/in/ammar-ibnu-shamim/" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn</a>
+          <a href="https://www.kaggle.com/ammarshamim" target="_blank" rel="noopener noreferrer" class="contact-link">Kaggle</a>
+          <a href="https://independent.academia.edu/AMMARSHAMIM2" target="_blank" rel="noopener noreferrer" class="contact-link">Academia</a>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="container">
-      <p>
-        © 2026 <span>Ammar Ibnu Shamim</span>.
-        Academic Portfolio.
-      </p>
+      &copy; 2026 <span>Ammar Ibnu Shamim</span> · Academic Portfolio
     </div>
   </footer>
 
   <script>
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
-
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("active");
-      menuToggle.setAttribute("aria-expanded", isOpen);
-      menuToggle.textContent = isOpen ? "×" : "☰";
-    });
-
-    document.querySelectorAll(".nav-links a").forEach(link => {
-      link.addEventListener("click", () => {
-        navLinks.classList.remove("active");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.textContent = "☰";
+    // Mobile navigation toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('active');
+        menuToggle.setAttribute('aria-expanded', isOpen);
       });
-    });
+    }
   </script>
-
 </body>
 </html>
