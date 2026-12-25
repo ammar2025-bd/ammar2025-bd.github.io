@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ammar2025-bd.github.io/sitemap.xml
